@@ -12,4 +12,4 @@ If you were to look at `about:config` there is a option for `browser.nova.enable
 - Python 3.10 or newer
 
 # Preview
-<img src="media/preview.png" width="600">
+<img src="media/preview.png" width="1000">
