@@ -11,8 +11,8 @@ If you were to look at `about:config` there is an option for `browser.nova.enabl
 - Firefox being closed
 - Python 3.10 or newer
 
-**Usage**
+## Usage
 Just run the script.py as is, there are no extra libraries required
 
-# Preview
+## Preview
 <img src="media/preview.png" width="1000">
