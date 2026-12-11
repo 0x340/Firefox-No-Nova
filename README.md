@@ -12,7 +12,7 @@ If you were to look at `about:config` there is an option for `browser.nova.enabl
 - Python 3.10 or newer
 
 ## Usage
-Just run the script.py as is, there are no extra libraries required
+Just run the `script.py` as is, there are no extra libraries required
 
 ## Preview
 <img src="media/preview.png" width="1000">
