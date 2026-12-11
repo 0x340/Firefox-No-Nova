@@ -10,11 +10,10 @@ If you want to restore it or turn it back on you can, after running the script i
 
 **Requirements**
 - Administrator
-- Firefox being closed
 - Python 3.10 or newer
 
 ## Usage
-Just run the `script.py` as is, there are no extra libraries required
+Just run the `script.py` as is make sure Firefox being closed while running it, also there are no extra libraries required
 
 ## Preview
 <img src="media/preview.png" width="1000">
