@@ -6,7 +6,7 @@ If you were to look at `about:config` there is an option for `browser.nova.enabl
 
 If you want to restore it or turn it back on you can, after running the script it will be false and unlocked so you can freely edit it whenever you want.
 
-> You might have to re-apply it every update
+> Keep in mind that you might have to re-apply it every update
 
 **Requirements**
 - Administrator
