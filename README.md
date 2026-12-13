@@ -17,3 +17,5 @@ Just run the `script.py` as is make sure Firefox being closed while running it, 
 
 ## Preview
 <img src="media/preview.png" width="1000">
+
+*I would appreciate  a star*
